@@ -1,0 +1,23 @@
+{
+    "choose_browser": "patchright",
+    "email_suffix": "@outlook.com",
+    "proxy": "",
+    "bot_protection_wait": 11,
+    "max_captcha_retries": 2,
+    "concurrent_flows": 1,
+    "max_tasks": 1,
+    "oauth2": {
+        "enable_oauth2": false,
+        "client_id": "",
+        "redirect_url": "",
+        "Scopes": [
+            "offline_access",
+            "https://graph.microsoft.com/Mail.ReadWrite",
+            "https://graph.microsoft.com/Mail.Send",
+            "https://graph.microsoft.com/User.Read"
+        ]
+    },
+    "playwright": {
+        "browser_path": ""
+    }
+}
